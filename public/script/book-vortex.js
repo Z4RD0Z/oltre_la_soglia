@@ -20,9 +20,17 @@ const books = [
 	image: "https://covers.openlibrary.org/b/isbn/8875210977-M.jpg",
         title: "L'uomo che cadde sulla Terra",
         author: "Walter Tevis",
+        status: "Letto Novembre 2026",
+        score: "4"
+    },
+    {   id: 4,
+	image: "https://covers.openlibrary.org/b/isbn/9781542386005-M.jpg",
+        title: "La guerra dei mondi",
+        author: "H.G Wells",
         status: "Lettura in corso",
         score: "0"
-    }
+    },
+
 ];
 
 const universe = document.getElementById( 'universe' );
@@ -95,7 +103,7 @@ function showBookCard ( it, clientX, clientY )
   <h2>${it.book.title}</h2>
   <p><strong>Autore:</strong> ${it.book.author}</p>
   <p><strong>Stato lettura:</strong> ${it.book.status}</p>
-  <p><strong>Voto:</strong> ${renderTentacleScore( it.book.score, 5 )}</p>
+  <p><strong>Indice di gradimento:</strong> ${renderTentacleScore( it.book.score, 5 )}</p>
 `;
     infoCard.classList.add( 'visible' );
     positionInfoCard( clientX, clientY );
